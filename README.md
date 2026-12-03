@@ -1,3 +1,9 @@
+> **📦 本仓库已归档迁移（2026-12-03）**  
+> 为避免多仓版本分叉，本教程已合并至持续维护的主旗舰仓：**[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)** 与 **[ai-subscription-codex-invoice-handbook](https://github.com/siuserxiaowei/ai-subscription-codex-invoice-handbook)**。  
+> 最新在售档位（含 ChatGPT Go / Plus / 5x / 20x 与 Gemini Pro / Ultra）、实时价格、免账号密码但需订单页一次性临时 `Session JSON`（不入库、可撤销）说明请以 [payforgpt.com/price](https://payforgpt.com/price) 为准。
+
+---
+
 # ChatGPT Plus / Pro 100 / Pro 200 会员选购、国内开票报销与订单排查手册（2026-11）
 
 面向国内个人与企业采购者的 ChatGPT 订阅核对与第三方开通教程。由 [PayForGPT](https://payforgpt.com/?utm_source=github_subscription_guide&utm_medium=readme&utm_campaign=seo_202611) 独立整理维护，**非 OpenAI 官方项目，与 OpenAI 无隶属关系**。最后整理：2026-11-17（Asia/Shanghai）。
